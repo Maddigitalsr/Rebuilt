@@ -12,6 +12,6 @@ public interface IntakeIO extends BaseIO<IntakeIO.IntakeIOInputs>, IORefresher {
 
     }
 
-    void setSpeed(double rps;)
+    void setSpeed(double rps);
 
 -
